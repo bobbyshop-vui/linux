@@ -61,11 +61,13 @@ hãy bổ sung tên và địa chỉ thư điện tử vào trường ``:ngườ
 tệp này, đồng thời thêm một mục tương ứng vào tệp MAINTAINERS ở thư mục gốc
 của mã nguồn.
 
-Các tài liệu đã dịch
-====================
+Làm việc với cộng đồng phát triển
+=================================
 
-Hiện chưa có tài liệu nào được dịch. Khi có, các mục sẽ được liệt kê bên dưới
-theo cấu trúc giống tài liệu gốc.
+Các hướng dẫn cơ bản để tương tác với cộng đồng phát triển nhân và để công
+sức của bạn được đưa vào nhân. Hiện mới có một phần các tài liệu được dịch.
 
 .. toctree::
    :maxdepth: 1
+
+   process/index
