@@ -11,13 +11,13 @@ hỗ trợ của AI khi đóng góp cho nhân Linux.
 Các công cụ AI hỗ trợ phát triển nhân Linux nên tuân theo quy trình phát triển
 nhân tiêu chuẩn:
 
-* Documentation/process/development-process.rst
-* Documentation/process/coding-style.rst
-* Documentation/process/submitting-patches.rst
+* Documentation/translations/vi_VN/process/development-process.rst
+* Documentation/translations/vi_VN/process/coding-style.rst
+* Documentation/translations/vi_VN/process/submitting-patches.rst
 
 Để biết hướng dẫn về nội dung do các trợ lý lập trình AI sinh ra, xem:
 
-* Documentation/process/generated-content.rst
+* Documentation/translations/vi_VN/process/generated-content.rst
 
 Yêu cầu về giấy phép và pháp lý
 ===============================
@@ -74,5 +74,5 @@ các bước sau:
 9. Đọc Documentation/process/threat-model.rst để xác định lỗi là một lỗ hổng
    bảo mật hay một lỗi thông thường, và để người báo cáo tự xem xét kết quả
    (trợ lý tuyệt đối không được tự gửi bất cứ thứ gì). Lỗi thông thường được gửi
-   như mô tả trong Documentation/process/submitting-patches.rst, lỗ hổng bảo
+   như mô tả trong Documentation/translations/vi_VN/process/submitting-patches.rst, lỗ hổng bảo
    mật như mô tả trong Documentation/process/security-bugs.rst.

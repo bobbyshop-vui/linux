@@ -66,7 +66,7 @@ Hướng dẫn
 =========
 
 Trước hết, hãy đọc Developer's Certificate of Origin:
-Documentation/process/submitting-patches.rst. Các quy tắc của nó đơn giản và đã
+Documentation/translations/vi_VN/process/submitting-patches.rst. Các quy tắc của nó đơn giản và đã
 có hiệu lực từ lâu. Chúng đã bao quát nhiều đóng góp do công cụ sinh ra. Hãy
 bảo đảm rằng bạn hiểu toàn bộ phần mình gửi và sẵn sàng trả lời các bình luận
 xét duyệt.
@@ -111,4 +111,4 @@ Tham khảo
 
 Để biết hướng dẫn cụ thể về các trợ lý lập trình AI, xem:
 
-* Documentation/process/coding-assistants.rst
+* Documentation/translations/vi_VN/process/coding-assistants.rst

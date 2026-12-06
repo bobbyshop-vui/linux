@@ -10,8 +10,8 @@ khi có vẻ khó khăn nếu bạn chưa quen với "hệ thống". Tài liệu
 các gợi ý có thể tăng đáng kể khả năng thay đổi của bạn được chấp nhận.
 
 Tài liệu chứa rất nhiều gợi ý được trình bày ngắn gọn. Để biết chi tiết về quy
-trình phát triển nhân, xem ``Documentation/process/development-process.rst``.
-Ngoài ra, hãy đọc ``Documentation/process/submit-checklist.rst`` để có danh sách
+trình phát triển nhân, xem ``Documentation/translations/vi_VN/process/development-process.rst``.
+Ngoài ra, hãy đọc ``Documentation/translations/vi_VN/process/submit-checklist.rst`` để có danh sách
 các việc cần kiểm tra trước khi gửi mã. Riêng bản vá cho device tree bindings,
 xem ``Documentation/devicetree/bindings/submitting-patches.rst``.
 
@@ -174,7 +174,7 @@ Kiểm tra phong cách thay đổi
 ----------------------------
 
 Kiểm tra bản vá để phát hiện các vi phạm phong cách cơ bản; chi tiết xem trong
-``Documentation/process/coding-style.rst``. Không làm vậy chỉ khiến người xét
+``Documentation/translations/vi_VN/process/coding-style.rst``. Không làm vậy chỉ khiến người xét
 duyệt mất thời gian và bản vá có thể bị từ chối mà thậm chí không được đọc.
 
 Một ngoại lệ đáng chú ý là khi chuyển mã từ tệp này sang tệp khác: trong trường
@@ -820,7 +820,7 @@ Tài liệu tham khảo
   <http://www.kroah.com/log/linux/maintainer-05.html>,
   <http://www.kroah.com/log/linux/maintainer-06.html>
 
-* Tài liệu nhân ``Documentation/process/coding-style.rst``
+* Tài liệu nhân ``Documentation/translations/vi_VN/process/coding-style.rst``
 
 * Thư của Linus Torvalds về định dạng bản vá chuẩn:
   <https://lore.kernel.org/r/Pine.LNX.4.58.0504071023190.28951@ppc970.osdl.org>

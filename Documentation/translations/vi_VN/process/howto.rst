@@ -9,7 +9,7 @@ Tóm tắt: Hướng dẫn phát triển nhân Linux (HOWTO)
 .. note::
 
    Đây là bản **tóm tắt** bằng tiếng Việt, không phải bản dịch đầy đủ của
-   :ref:`process_howto`. Khi cần chi tiết hoặc có điểm chưa rõ, hãy đọc bản
+   :ref:`vi_VN_process_howto`. Khi cần chi tiết hoặc có điểm chưa rõ, hãy đọc bản
    tiếng Anh, là bản chính thức duy nhất.
 
 Tài liệu gốc hướng dẫn cách trở thành nhà phát triển nhân Linux và cách làm
@@ -45,9 +45,9 @@ Tài liệu gốc liệt kê các tài liệu bắt buộc đọc trong cây mã
   hình, biên dịch nhân. Người mới nên bắt đầu từ đây.
 * ``Documentation/process/changes.rst``: phiên bản tối thiểu của các gói phần
   mềm cần để biên dịch và chạy nhân.
-* ``Documentation/process/coding-style.rst``: phong cách lập trình của nhân.
+* ``Documentation/translations/vi_VN/process/coding-style.rst``: phong cách lập trình của nhân.
   Mọi mã mới phải tuân theo.
-* ``Documentation/process/submitting-patches.rst``: cách tạo và gửi bản vá.
+* ``Documentation/translations/vi_VN/process/submitting-patches.rst``: cách tạo và gửi bản vá.
 * ``Documentation/process/stable-api-nonsense.rst``: lý do nhân cố ý không có
   API ổn định bên trong.
 * ``Documentation/process/security-bugs.rst``: cách báo lỗi bảo mật.

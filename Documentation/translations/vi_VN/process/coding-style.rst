@@ -8,7 +8,7 @@ Phong cách lập trình của nhân Linux
 .. note::
 
    Đây là bản dịch **một phần**: các mục quan trọng nhất của
-   :ref:`codingstyle` được dịch đầy đủ (mục 1, 2, 3, 4, 6, 7, 8, 14, 16 và
+   :ref:`vi_VN_codingstyle` được dịch đầy đủ (mục 1, 2, 3, 4, 6, 7, 8, 14, 16 và
    22). Các mục còn lại (5, 9, 10 đến 13, 15, 17 đến 21) hiện chỉ có bản tóm
    tắt ngắn trong tài liệu này; khi cần, hãy đọc bản tiếng Anh. Bản tiếng Anh
    là bản chính thức duy nhất.

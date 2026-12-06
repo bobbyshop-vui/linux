@@ -10,7 +10,7 @@ Dưới đây là một số việc cơ bản mà nhà phát triển nên làm n
 của mình được chấp nhận nhanh hơn.
 
 Tất cả những việc này nằm ngoài và bổ sung cho tài liệu được cung cấp trong
-:ref:`Documentation/process/submitting-patches.rst <submittingpatches>` và ở
+:ref:`Documentation/translations/vi_VN/process/submitting-patches.rst <vi_VN_submittingpatches>` và ở
 những nơi khác về việc gửi bản vá nhân Linux.
 
 Xem lại mã của bạn
@@ -21,7 +21,7 @@ Xem lại mã của bạn
    mà bạn dùng.
 
 2) Kiểm tra bản vá của bạn về phong cách chung như mô tả chi tiết trong
-   :ref:`Documentation/process/coding-style.rst <codingstyle>`.
+   :ref:`Documentation/translations/vi_VN/process/coding-style.rst <vi_VN_codingstyle>`.
 
 3) Mọi rào cản bộ nhớ (memory barrier) {ví dụ ``barrier()``, ``rmb()``,
    ``wmb()``} đều cần một chú thích trong mã nguồn giải thích logic của chúng
