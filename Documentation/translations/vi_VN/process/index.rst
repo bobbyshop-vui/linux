@@ -26,6 +26,7 @@ Giới thiệu về cách phát triển nhân vận hành
    :maxdepth: 1
 
    Hướng dẫn về quy trình phát triển nhân Linux <development-process>
+   Danh sách kiểm tra khi gửi bản vá <submit-checklist>
 
 Công cụ và hướng dẫn kỹ thuật cho nhà phát triển nhân
 -----------------------------------------------------
@@ -42,4 +43,6 @@ Các hướng dẫn về chính sách và tuyên bố của nhà phát triển
    :maxdepth: 1
 
    code-of-conduct
+   generated-content
+   coding-assistants
    conclave
